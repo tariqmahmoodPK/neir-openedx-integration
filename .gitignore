@@ -1,0 +1,15 @@
+logs/
+keys/
+*.log
+*.cache
+vendor/
+.env
+.DS_Store
+*.zip
+*.tar
+*.tar.gz
+cache/
+uploads/
+application/logs/
+application/cache/
+
